@@ -1,0 +1,330 @@
+[
+  [
+    {
+      "NamaKabupatenKota": "Kota Bogor",
+      "JumlahKerugian": 18448189,
+      "JumlahKebakaran": 60,
+      "TotalLuas": 1.039
+    },
+    {
+      "NamaKabupatenKota": "Kabupaten Bogor",
+      "JumlahKerugian": 17772372,
+      "JumlahKebakaran": 73,
+      "TotalLuas": 1.225
+    },
+    {
+      "NamaKabupatenKota": "Kabupaten Garut",
+      "JumlahKerugian": 5204749,
+      "JumlahKebakaran": 19,
+      "TotalLuas": 0.543
+    },
+    {
+      "NamaKabupatenKota": "Kabupaten Sukabumi",
+      "JumlahKerugian": 5156034,
+      "JumlahKebakaran": 35,
+      "TotalLuas": 0.687
+    },
+    {
+      "NamaKabupatenKota": "Kabupaten Indramayu",
+      "JumlahKerugian": 5071552,
+      "JumlahKebakaran": 49,
+      "TotalLuas": 0.9
+    },
+    {
+      "NamaKabupatenKota": "Kabupaten Karawang",
+      "JumlahKerugian": 5037088,
+      "JumlahKebakaran": 54,
+      "TotalLuas": 0.635
+    },
+    {
+      "NamaKabupatenKota": "Kabupaten Bekasi",
+      "JumlahKerugian": 4231918,
+      "JumlahKebakaran": 21,
+      "TotalLuas": 0.231
+    },
+    {
+      "NamaKabupatenKota": "Kabupaten Cirebon",
+      "JumlahKerugian": 3863289,
+      "JumlahKebakaran": 53,
+      "TotalLuas": 0.527
+    },
+    {
+      "NamaKabupatenKota": "Kabupaten Bandung Barat",
+      "JumlahKerugian": 3589391,
+      "JumlahKebakaran": 16,
+      "TotalLuas": 0.219
+    },
+    {
+      "NamaKabupatenKota": "Kabupaten Bandung",
+      "JumlahKerugian": 3412772,
+      "JumlahKebakaran": 29,
+      "TotalLuas": 0.242
+    },
+    {
+      "NamaKabupatenKota": "Kabupaten Subang",
+      "JumlahKerugian": 2880453,
+      "JumlahKebakaran": 32,
+      "TotalLuas": 0.393
+    },
+    {
+      "NamaKabupatenKota": "Kota Depok",
+      "JumlahKerugian": 2696425,
+      "JumlahKebakaran": 15,
+      "TotalLuas": 0.159
+    },
+    {
+      "NamaKabupatenKota": "Kabupaten Majalengka",
+      "JumlahKerugian": 2675509,
+      "JumlahKebakaran": 38,
+      "TotalLuas": 0.294
+    },
+    {
+      "NamaKabupatenKota": "Kabupaten Tasikmalaya",
+      "JumlahKerugian": 2322477,
+      "JumlahKebakaran": 17,
+      "TotalLuas": 0.281
+    },
+    {
+      "NamaKabupatenKota": "Kota Bandung",
+      "JumlahKerugian": 2102210,
+      "JumlahKebakaran": 36,
+      "TotalLuas": 0.199
+    },
+    {
+      "NamaKabupatenKota": "Kabupaten Cianjur",
+      "JumlahKerugian": 1904028,
+      "JumlahKebakaran": 16,
+      "TotalLuas": 0.2
+    },
+    {
+      "NamaKabupatenKota": "Kabupaten Sumedang",
+      "JumlahKerugian": 1700188,
+      "JumlahKebakaran": 12,
+      "TotalLuas": 0.087
+    },
+    {
+      "NamaKabupatenKota": "Kota Bekasi",
+      "JumlahKerugian": 1638648,
+      "JumlahKebakaran": 33,
+      "TotalLuas": 0.188
+    },
+    {
+      "NamaKabupatenKota": "Kabupaten Purwakarta",
+      "JumlahKerugian": 1438226,
+      "JumlahKebakaran": 9,
+      "TotalLuas": 0.064
+    },
+    {
+      "NamaKabupatenKota": "Kabupaten Kuningan",
+      "JumlahKerugian": 1404744,
+      "JumlahKebakaran": 31,
+      "TotalLuas": 0.299
+    },
+    {
+      "NamaKabupatenKota": "Kota Cirebon",
+      "JumlahKerugian": 1382509,
+      "JumlahKebakaran": 27,
+      "TotalLuas": 0.073
+    },
+    {
+      "NamaKabupatenKota": "Kabupaten Ciamis",
+      "JumlahKerugian": 1157163,
+      "JumlahKebakaran": 13,
+      "TotalLuas": 0.199
+    },
+    {
+      "NamaKabupatenKota": "Kota Sukabumi",
+      "JumlahKerugian": 1033266,
+      "JumlahKebakaran": 15,
+      "TotalLuas": 0.15
+    },
+    {
+      "NamaKabupatenKota": "Kota Tasikmalaya",
+      "JumlahKerugian": 997870,
+      "JumlahKebakaran": 21,
+      "TotalLuas": 0.156
+    },
+    {
+      "NamaKabupatenKota": "Kabupaten Pangandaran",
+      "JumlahKerugian": 827832,
+      "JumlahKebakaran": 8,
+      "TotalLuas": 0.116
+    },
+    {
+      "NamaKabupatenKota": "Kota Banjar",
+      "JumlahKerugian": 474643,
+      "JumlahKebakaran": 2,
+      "TotalLuas": 0.046
+    },
+    {
+      "NamaKabupatenKota": "Kota Cimahi",
+      "JumlahKerugian": 443187,
+      "JumlahKebakaran": 13,
+      "TotalLuas": 0.021
+    }
+  ],
+  [
+    {
+      "NamaKabupatenKota": "Kabupaten Bogor",
+      "JumlahKerugian": 11052290,
+      "JumlahKebakaran": 68,
+      "TotalLuas": 1.128
+    },
+    {
+      "NamaKabupatenKota": "Kota Bogor",
+      "JumlahKerugian": 6669903,
+      "JumlahKebakaran": 47,
+      "TotalLuas": 0.733
+    },
+    {
+      "NamaKabupatenKota": "Kabupaten Karawang",
+      "JumlahKerugian": 5043733,
+      "JumlahKebakaran": 39,
+      "TotalLuas": 0.614
+    },
+    {
+      "NamaKabupatenKota": "Kabupaten Indramayu",
+      "JumlahKerugian": 4677151,
+      "JumlahKebakaran": 38,
+      "TotalLuas": 0.679
+    },
+    {
+      "NamaKabupatenKota": "Kabupaten Bekasi",
+      "JumlahKerugian": 4464547,
+      "JumlahKebakaran": 44,
+      "TotalLuas": 0.549
+    },
+    {
+      "NamaKabupatenKota": "Kabupaten Cirebon",
+      "JumlahKerugian": 3960905,
+      "JumlahKebakaran": 48,
+      "TotalLuas": 0.668
+    },
+    {
+      "NamaKabupatenKota": "Kabupaten Sukabumi",
+      "JumlahKerugian": 3788045,
+      "JumlahKebakaran": 32,
+      "TotalLuas": 0.667
+    },
+    {
+      "NamaKabupatenKota": "Kabupaten Garut",
+      "JumlahKerugian": 3834375,
+      "JumlahKebakaran": 17,
+      "TotalLuas": 0.392
+    },
+    {
+      "NamaKabupatenKota": "Kabupaten Subang",
+      "JumlahKerugian": 3374797,
+      "JumlahKebakaran": 30,
+      "TotalLuas": 0.411
+    },
+    {
+      "NamaKabupatenKota": "Kota Depok",
+      "JumlahKerugian": 3179643,
+      "JumlahKebakaran": 18,
+      "TotalLuas": 0.325
+    },
+    {
+      "NamaKabupatenKota": "Kabupaten Bandung",
+      "JumlahKerugian": 3061347,
+      "JumlahKebakaran": 18,
+      "TotalLuas": 0.299
+    },
+    {
+      "NamaKabupatenKota": "Kota Bandung",
+      "JumlahKerugian": 2297173,
+      "JumlahKebakaran": 28,
+      "TotalLuas": 0.224
+    },
+    {
+      "NamaKabupatenKota": "Kabupaten Majalengka",
+      "JumlahKerugian": 2128642,
+      "JumlahKebakaran": 32,
+      "TotalLuas": 0.251
+    },
+    {
+      "NamaKabupatenKota": "Kota Bekasi",
+      "JumlahKerugian": 2070024,
+      "JumlahKebakaran": 32,
+      "TotalLuas": 0.241
+    },
+    {
+      "NamaKabupatenKota": "Kabupaten Cianjur",
+      "JumlahKerugian": 1892737,
+      "JumlahKebakaran": 12,
+      "TotalLuas": 0.198
+    },
+    {
+      "NamaKabupatenKota": "Kabupaten Bandung Barat",
+      "JumlahKerugian": 1894008,
+      "JumlahKebakaran": 13,
+      "TotalLuas": 0.148
+    },
+    {
+      "NamaKabupatenKota": "Kabupaten Kuningan",
+      "JumlahKerugian": 1926831,
+      "JumlahKebakaran": 25,
+      "TotalLuas": 0.226
+    },
+    {
+      "NamaKabupatenKota": "Kabupaten Tasikmalaya",
+      "JumlahKerugian": 1834486,
+      "JumlahKebakaran": 16,
+      "TotalLuas": 0.226
+    },
+    {
+      "NamaKabupatenKota": "Kota Cirebon",
+      "JumlahKerugian": 1805000,
+      "JumlahKebakaran": 20,
+      "TotalLuas": 0.202
+    },
+    {
+      "NamaKabupatenKota": "Kabupaten Sumedang",
+      "JumlahKerugian": 1798433,
+      "JumlahKebakaran": 12,
+      "TotalLuas": 0.142
+    },
+    {
+      "NamaKabupatenKota": "Kabupaten Purwakarta",
+      "JumlahKerugian": 1727000,
+      "JumlahKebakaran": 13,
+      "TotalLuas": 0.175
+    },
+    {
+      "NamaKabupatenKota": "Kabupaten Ciamis",
+      "JumlahKerugian": 1528929,
+      "JumlahKebakaran": 14,
+      "TotalLuas": 0.19
+    },
+    {
+      "NamaKabupatenKota": "Kota Sukabumi",
+      "JumlahKerugian": 1457652,
+      "JumlahKebakaran": 14,
+      "TotalLuas": 0.164
+    },
+    {
+      "NamaKabupatenKota": "Kota Tasikmalaya",
+      "JumlahKerugian": 1314625,
+      "JumlahKebakaran": 18,
+      "TotalLuas": 0.173
+    },
+    {
+      "NamaKabupatenKota": "Kabupaten Pangandaran",
+      "JumlahKerugian": 1069625,
+      "JumlahKebakaran": 11,
+      "TotalLuas": 0.148
+    },
+    {
+      "NamaKabupatenKota": "Kota Cimahi",
+      "JumlahKerugian": 705825,
+      "JumlahKebakaran": 14,
+      "TotalLuas": 0.082
+    },
+    {
+      "NamaKabupatenKota": "Kota Banjar",
+      "JumlahKerugian": 455000,
+      "JumlahKebakaran": 3,
+      "TotalLuas": 0.056
+    }
+  ]
+]
